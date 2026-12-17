@@ -19,36 +19,6 @@ TruAgent gives multi-agent teams a realistic, isolated world to work in. Instead
 | [**Frontend**](https://github.com/truagent-world/Frontend) | Web UI: homepage, 5-step Quick Start builder, Trace Viewer, and compiled Handbook |
 | [**Handbook**](https://github.com/truagent-world/Handbook) | Single source of truth for setup, quickstarts, concepts, scenario guides, and specs |
 
-### How They Fit Together
-
-```text
-Frontend  (Web UI, Quick Start, Trace Viewer, compiled Handbook)
-   ▲  ▲
-   │  └─ compiled from ── Handbook  (Markdown docs & architecture diagrams)
-   │
-   └─ served locally by ─ TruLab    (Core kernel, CLI & local HTTP backend)
-                             │
-                             └─ validates & runs ── Scenarios  (Scenario / Case packages)
-```
-
-Place `TruLab`, `Scenarios`, and `Frontend` (plus `Handbook` when editing docs) as sibling directories:
-
-```bash
-git clone https://github.com/truagent-world/TruLab.git
-git clone https://github.com/truagent-world/Scenarios.git
-git clone https://github.com/truagent-world/Frontend.git
-git clone https://github.com/truagent-world/Handbook.git   # optional: docs source
-```
-
-## Quick Start
-
-```bash
-cd TruLab
-./setup.sh && source .venv/bin/activate
-python3 -m trulab.web --session-admin --port 8766
-```
-
-Open `http://localhost:8766/` for the homepage or `http://localhost:8766/handbook.html` for the offline Handbook. For full prerequisites, CLI workflows, and troubleshooting, see the [Handbook](https://truagent-world.github.io/handbook.html) (or [TruLab](https://github.com/truagent-world/TruLab) for command shortcuts).
 
 ## Roadmap
 
