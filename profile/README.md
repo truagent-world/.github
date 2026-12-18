@@ -6,18 +6,19 @@
 
 TruAgent gives each trial its own copy of a working environment — separating **Environment in the World** (shared records, services, permissions, and events), **Agent** (model, tools, and instructions), and **Task** (goal, workflow, and checks on the final state). Reset the environment, change one condition (roles, permissions, locking, or team structure), and compare the outcomes from chat logs, aligned traces, and final world state.
 
-- **Realism** — Shared mutable records and real consequences beyond toy tasks, responding to new agent actions inside an isolated sandbox.
-- **Observability** — Full traces of every task beyond pass or fail, capturing arrivals, messages, tool calls, conflicts, writes, and token usage on a shared timeline.
+- **Realism** — Shared mutable records and real consequences beyond toy tasks, responding to new agent actions inside an isolated environment.
 - **Scalability** — Run many **Cases** and repeated trials in parallel on lightweight, disposable environment copies from one reusable kernel.
+- **Observability** — Full traces of every task beyond pass or fail, capturing arrivals, messages, tool calls, conflicts, writes, and token usage on a shared timeline.
+
 
 ## Repositories
 
 | Repository | Role |
 | --- | --- |
 | [**TruLab**](https://github.com/truagent-world/TruLab) | Core runtime kernel, CLI, and local web server |
-| [**Scenarios**](https://github.com/truagent-world/Scenarios) | Runnable `schema_version: "3.0"` scenario packages and starter template |
+| [**Scenarios**](https://github.com/truagent-world/Scenarios) | Runnable scenario packages and starter template |
 | [**Frontend**](https://github.com/truagent-world/Frontend) | Web UI: homepage, 5-step Quick Start builder, Trace Viewer, and compiled Handbook |
-| [**Handbook**](https://github.com/truagent-world/Handbook) | Single source of truth for setup, quickstarts, concepts, scenario guides, and specs |
+| [**Handbook**](https://github.com/truagent-world/Handbook) | Truth for setup, quickstarts, concepts, scenario guides, and specs |
 
 ## Roadmap
 
