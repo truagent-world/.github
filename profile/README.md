@@ -2,7 +2,7 @@
 
 **The Environment Layer for the Agentic AI Stack.**
 
-[Website](https://truagent-world.github.io/) · [Case Studies](https://truagent-world.github.io/TruLab.html#exploration) · [Handbook](https://truagent-world.github.io/handbook.html) · [S4 Lab](https://mincyu.github.io/)
+[Website](https://truagent-world.github.io/) · [Case Studies](https://truagent-world.github.io/TruLab.html#exploration) · [Handbook](https://truagent-world.github.io/handbook.html) · [S4 Lab](https://mincyu.github.io/group/)
 
 TruAgent gives each trial its own copy of a working environment — separating **Environment in the World** (shared records, services, permissions, and events), **Agent** (model, tools, and instructions), and **Task** (goal, workflow, and checks on the final state). Reset the environment, change one condition (roles, permissions, locking, or team structure), and compare the outcomes from chat logs, aligned traces, and final world state.
 
