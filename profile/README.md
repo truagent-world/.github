@@ -15,7 +15,7 @@ TruAgent gives each trial its own copy of a working environment — separating *
 
 | Repository | Role |
 | --- | --- |
-| [**TruLab**](https://github.com/truagent-world/TruLab) | Core runtime kernel, CLI, and local web server |
+| [**TruLab**](https://github.com/truagent-world/TruLab) | Core runtime kernel, CLI |
 | [**Scenarios**](https://github.com/truagent-world/Scenarios) | Runnable scenario packages and starter template |
 | [**Frontend**](https://github.com/truagent-world/Frontend) | Web UI: homepage, 5-step Quick Start builder, Trace Viewer, and compiled Handbook |
 | [**Handbook**](https://github.com/truagent-world/Handbook) | Truth for setup, quickstarts, concepts, scenario guides, and specs |
